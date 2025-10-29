@@ -4,8 +4,8 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/coderashhar/Green-Hydrogen-AMASQIS.AI.git
-cd Green-Hydrogen-AMASQIS.AI
+git clone https://github.com/saravanakumar7892/GreenH2/edit/main/README.md
+cd GreenH2
 ``` 
 
 ### 2. Install Dependencies 
